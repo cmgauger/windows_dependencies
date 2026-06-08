@@ -24,6 +24,8 @@ Included libraries are:
   - `libpdcurses.lib`
 * Zlib v1.3.1
   - `libz.lib`
+* libpng16 v1.6.37
+ - `libpng16.lib`
 * libxml2 v2.14.5
   - `libxml2.lib`
 * libxslt v1.1.43
